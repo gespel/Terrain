@@ -1,0 +1,9 @@
+{
+  "clangd.arguments": [
+    "--header-insertion=never",
+    "--compile-commands-dir=${workspaceFolder}",
+    "--background-index",
+    "--clang-tidy=false"
+  ],
+  "C_Cpp.intelliSenseEngine": "disabled"
+}

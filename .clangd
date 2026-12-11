@@ -1,0 +1,74 @@
+CompileFlags:
+  Add:
+    - -std=c++20
+    - -DLINUX=1
+    - -DDEBUG=1
+    - -D_DEBUG=1
+    - -DJUCE_PROJUCER_VERSION=0x90007
+    - -DJUCE_MODULE_AVAILABLE_juce_analytics=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_basics=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_devices=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_formats=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_processors=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1
+    - -DJUCE_MODULE_AVAILABLE_juce_audio_utils=1
+    - -DJUCE_MODULE_AVAILABLE_juce_core=1
+    - -DJUCE_MODULE_AVAILABLE_juce_data_structures=1
+    - -DJUCE_MODULE_AVAILABLE_juce_events=1
+    - -DJUCE_MODULE_AVAILABLE_juce_graphics=1
+    - -DJUCE_MODULE_AVAILABLE_juce_gui_basics=1
+    - -DJUCE_MODULE_AVAILABLE_juce_gui_extra=1
+    - -DJUCE_MODULE_AVAILABLE_juce_dsp=1
+    - -DJUCE_MODULE_AVAILABLE_juce_osc=1
+    - -DJUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1
+    - -DJUCE_VST3_CAN_REPLACE_VST2=0
+    - -DJUCE_STRICT_REFCOUNTEDPOINTER=1
+    - -DJUCE_SHARED_CODE=1
+    - -DJUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone
+    - -DJUCER_LINUX_MAKE_6D53C8B4=1
+    - -DJUCE_APP_VERSION=1.0.0
+    - -DJUCE_APP_VERSION_HEX=0x10000
+    - -DJUCE_USE_EXTERNAL_TEMPORARY_SUBPROCESS=1
+    - -DJucePlugin_Build_VST=0
+    - -DJucePlugin_Build_VST3=1
+    - -DJucePlugin_Build_AU=1
+    - -DJucePlugin_Build_AUv3=0
+    - -DJucePlugin_Build_AAX=0
+    - -DJucePlugin_Build_Standalone=1
+    - -DJucePlugin_Build_Unity=0
+    - -DJucePlugin_Build_LV2=0
+    - -DJucePlugin_Enable_IAA=0
+    - -DJucePlugin_Enable_ARA=0
+    - -DJucePlugin_IsSynth=0
+    - -DJucePlugin_WantsMidiInput=0
+    - -DJucePlugin_ProducesMidiOutput=0
+    - -DJucePlugin_IsMidiEffect=0
+    - -DJucePlugin_EditorRequiresKeyboardFocus=0
+    - -DJucePlugin_Version=1.0.0
+    - -DJucePlugin_VersionCode=0x10000
+    - -I/home/sten/JUCE/modules
+    - -I/home/sten/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK
+    - -I/home/sten/AudioProgramming/Terrain/JuceLibraryCode
+    - -I/home/sten/AudioProgramming/Terrain/Builds/LinuxMakefile/pre_build
+    - -I/usr/include/gtk-3.0
+    - -I/usr/include/pango-1.0
+    - -I/usr/include/cairo
+    - -I/usr/include/gdk-pixbuf-2.0
+    - -I/usr/include/atk-1.0
+    - -I/usr/include/dbus-1.0
+    - -I/usr/lib/dbus-1.0/include
+    - -I/usr/include/harfbuzz
+    - -I/usr/include/freetype2
+    - -I/usr/include/glib-2.0
+    - -I/usr/lib/glib-2.0/include
+    - -I/usr/include/webkitgtk-4.1
+    - -pthread
+
+Diagnostics:
+  Suppress:
+    - pp_including_mainfile_in_preamble
+  UnusedIncludes: None
+
+Index:
+  Background: Build

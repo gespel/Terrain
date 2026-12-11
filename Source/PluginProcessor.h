@@ -9,6 +9,7 @@
 #pragma once
 
 #include <JuceHeader.h>
+#include "Terrain.h"
 
 //==============================================================================
 /**
@@ -55,5 +56,8 @@ public:
 
 private:
     //==============================================================================
+    Terrain *t;
+    Terrain *lowOsc;
+    juce::dsp::IIR::Filter<float> mainFilter;
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (TerrainAudioProcessor)
 };
