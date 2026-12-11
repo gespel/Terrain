@@ -94,7 +94,7 @@ void TerrainAudioProcessor::changeProgramName (int index, const juce::String& ne
 void TerrainAudioProcessor::prepareToPlay (double sampleRate, int samplesPerBlock)
 {
     this->t = new Terrain(sampleRate, 220);
-    this->lowOsc = new Terrain(sampleRate, 1);
+    this->lowOsc = new Sawtooth(sampleRate, 0.05);
     *(this->mainFilter).coefficients = juce::dsp::IIR::ArrayCoefficients<float>::makeLowPass(sampleRate, 440);
 }
 
@@ -135,7 +135,7 @@ void TerrainAudioProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce
     auto* channelRight = buffer.getWritePointer(1);
 
     for (int sample = 0; sample < buffer.getNumSamples(); sample++) {
-        *(this->mainFilter).coefficients = juce::dsp::IIR::ArrayCoefficients<float>::makeLowPass(this->getSampleRate(), std::abs(lowOsc->getSample()) * 880);
+        *(this->mainFilter).coefficients = juce::dsp::IIR::ArrayCoefficients<float>::makeLowPass(this->getSampleRate(), 220 + std::abs(lowOsc->getSample()) * 2400);
         float s = t->getSample();
         s = this->mainFilter.processSample(s);
         channelLeft[sample] = s;

@@ -4,6 +4,8 @@
               addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="latest">
   <MAINGROUP id="huaEeQ" name="Terrain">
     <GROUP id="{18551147-8920-FE64-A5B8-DD5342A84E18}" name="Source">
+      <FILE id="WHn6dO" name="Sawtooth.cpp" compile="1" resource="0" file="Source/Sawtooth.cpp"/>
+      <FILE id="kqYzSg" name="Sawtooth.h" compile="0" resource="0" file="Source/Sawtooth.h"/>
       <FILE id="w0Sn4Z" name="Terrain.cpp" compile="1" resource="0" file="Source/Terrain.cpp"/>
       <FILE id="G3LHwn" name="Terrain.h" compile="0" resource="0" file="Source/Terrain.h"/>
       <FILE id="jkm1JC" name="PluginProcessor.cpp" compile="1" resource="0"

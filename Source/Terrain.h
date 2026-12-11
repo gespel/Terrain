@@ -9,6 +9,8 @@
 */
 
 #pragma once
+#include "Sawtooth.h"
+#include <vector>
 
 class Terrain {
 public:
@@ -20,5 +22,6 @@ private:
     float frequency;
     float sampleRate;
     float sample;
-    
+    int numberOfOscillators;
+    std::vector<Sawtooth*> oscs;
 };

@@ -10,6 +10,7 @@
 
 #include <JuceHeader.h>
 #include "Terrain.h"
+#include "Sawtooth.h"
 
 //==============================================================================
 /**
@@ -57,7 +58,7 @@ public:
 private:
     //==============================================================================
     Terrain *t;
-    Terrain *lowOsc;
+    Sawtooth *lowOsc;
     juce::dsp::IIR::Filter<float> mainFilter;
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (TerrainAudioProcessor)
 };

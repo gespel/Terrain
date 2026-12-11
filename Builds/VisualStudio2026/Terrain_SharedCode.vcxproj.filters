@@ -835,6 +835,9 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\Source\Sawtooth.cpp">
+      <Filter>Terrain\Source</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\Terrain.cpp">
       <Filter>Terrain\Source</Filter>
     </ClCompile>
@@ -5085,6 +5088,9 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\Source\Sawtooth.h">
+      <Filter>Terrain\Source</Filter>
+    </ClInclude>
     <ClInclude Include="..\..\Source\Terrain.h">
       <Filter>Terrain\Source</Filter>
     </ClInclude>

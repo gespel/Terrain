@@ -9,19 +9,35 @@
 */
 
 #include "Terrain.h"
+#include <cstdlib>
+#include <iostream>
+#include <ctime>
 
 Terrain::Terrain(float sampleRate, float frequency) {
+    std::srand(std::time(0));
     this->phase = 0;
     this->sample = 0;
     this->frequency = 220;
     this->sampleRate = sampleRate;
     this->frequency = frequency;
+    this->numberOfOscillators = 20;
+
+    for (int i = 0; i < this->numberOfOscillators; i++) {
+        float r = static_cast <float> (rand()) / static_cast <float> (RAND_MAX);
+        this->oscs.push_back(new Sawtooth(sampleRate, frequency + (10 * static_cast <float> (rand()) / static_cast <float> (RAND_MAX) * r)));
+    }
+    for (int i = 0; i < this->numberOfOscillators; i++) {
+        float r = static_cast <float> (rand()) / static_cast <float> (RAND_MAX);
+        this->oscs.push_back(new Sawtooth(sampleRate, frequency / 2 + (static_cast <float> (rand()) / static_cast <float> (RAND_MAX) * r)));
+    }
 }
 
 float Terrain::getSample() {
-    this->sample = this->sample + (this->frequency / this->sampleRate);
-    if (this->sample > 1) {
-        this->sample = -1.0;
+    float out = 0.f;
+
+    for (auto* osc : this->oscs) {
+        out += osc->getSample();
     }
-    return this->sample;
+
+    return out / this->numberOfOscillators / 2;
 }
