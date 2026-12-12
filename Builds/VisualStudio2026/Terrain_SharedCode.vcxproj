@@ -144,6 +144,7 @@
     </Bscmake>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\Source\Sine.cpp"/>
     <ClCompile Include="..\..\Source\Sawtooth.cpp"/>
     <ClCompile Include="..\..\Source\Terrain.cpp"/>
     <ClCompile Include="..\..\Source\PluginProcessor.cpp"/>
@@ -4154,6 +4155,7 @@
     <ClCompile Include="..\..\JuceLibraryCode\include_juce_osc.cpp"/>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\Source\Sine.h"/>
     <ClInclude Include="..\..\Source\Sawtooth.h"/>
     <ClInclude Include="..\..\Source\Terrain.h"/>
     <ClInclude Include="..\..\Source\PluginProcessor.h"/>

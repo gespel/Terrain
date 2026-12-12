@@ -94,7 +94,7 @@ void TerrainAudioProcessor::changeProgramName (int index, const juce::String& ne
 void TerrainAudioProcessor::prepareToPlay (double sampleRate, int samplesPerBlock)
 {
     this->t = new Terrain(sampleRate, 220);
-    this->lowOsc = new Sawtooth(sampleRate, 0.05);
+    this->lowOsc = new Sine(sampleRate, 0.05);
     *(this->mainFilter).coefficients = juce::dsp::IIR::ArrayCoefficients<float>::makeLowPass(sampleRate, 440);
 }
 
