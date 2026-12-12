@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <JUCERPROJECT id="cnutFH" name="Terrain" projectType="audioplug" useAppConfig="0"
-              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="latest">
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="latest"
+              companyWebsite="sten-heimbrodt.de" companyName="Phi Instruments">
   <MAINGROUP id="huaEeQ" name="Terrain">
     <GROUP id="{18551147-8920-FE64-A5B8-DD5342A84E18}" name="Source">
       <FILE id="IsQ5Xh" name="Sine.cpp" compile="1" resource="0" file="Source/Sine.cpp"/>
@@ -18,6 +19,7 @@
             file="Source/PluginEditor.cpp"/>
       <FILE id="tD10YZ" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
     </GROUP>
+    <FILE id="mkXKTa" name="bg.png" compile="0" resource="1" file="Source/bg.png"/>
   </MAINGROUP>
   <MODULES>
     <MODULE id="juce_analytics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>

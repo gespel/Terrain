@@ -15,7 +15,7 @@ TerrainAudioProcessorEditor::TerrainAudioProcessorEditor (TerrainAudioProcessor&
 {
     // Make sure that before the constructor has finished, you've set the
     // editor's size to whatever you need it to be.
-    setSize (400, 300);
+    setSize (960, 540);
 }
 
 TerrainAudioProcessorEditor::~TerrainAudioProcessorEditor()
@@ -28,9 +28,11 @@ void TerrainAudioProcessorEditor::paint (juce::Graphics& g)
     // (Our component is opaque, so we must completely fill the background with a solid colour)
     g.fillAll (getLookAndFeel().findColour (juce::ResizableWindow::backgroundColourId));
 
-    g.setColour (juce::Colours::white);
+    g.setColour (juce::Colours::black);
+    juce::Image background = juce::ImageCache::getFromMemory (BinaryData::bg_png, BinaryData::bg_pngSize);
+    g.drawImage (background, getLocalBounds().toFloat(), juce::RectanglePlacement::centred);
     g.setFont (juce::FontOptions (15.0f));
-    g.drawFittedText ("Hello World!", getLocalBounds(), juce::Justification::centred, 1);
+    g.drawFittedText ("Made by Phi-Instruments", getLocalBounds(), juce::Justification::bottomRight, 1);
 }
 
 void TerrainAudioProcessorEditor::resized()

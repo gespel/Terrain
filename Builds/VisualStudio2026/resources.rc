@@ -16,6 +16,7 @@ BEGIN
   BEGIN
     BLOCK "040904E4"
     BEGIN
+      VALUE "CompanyName",  "Phi Instruments\0"
       VALUE "FileDescription",  "Terrain\0"
       VALUE "FileVersion",  "1.0.0\0"
       VALUE "ProductName",  "Terrain\0"
